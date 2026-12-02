@@ -1,0 +1,50 @@
+{
+  "dataset_path": "D:\\College\\SIG\\krakatau-sentinel\\data\\raw\\aqi_hourly.csv",
+  "dataset_sha256": "66c01d34c03f519cca6dfb61da15b5bb9823dd035e9411a4f351e73a3737c34c",
+  "jumlah_baris_bersih": 26280,
+  "titik_terinterpolasi": {
+    "aqi_us": 0,
+    "pm25": 0,
+    "pm10": 0,
+    "so2": 0,
+    "co": 0,
+    "wind_speed": 0,
+    "temp_c": 0,
+    "humidity_pct": 0
+  },
+  "total_terinterpolasi": 0,
+  "split_baris": {
+    "train": 18396,
+    "val": 3942,
+    "test": 3942
+  },
+  "window_shape": {
+    "X_train": [
+      18370,
+      24,
+      8
+    ],
+    "y_train": [
+      18370,
+      3
+    ],
+    "X_val": [
+      3916,
+      24,
+      8
+    ],
+    "y_val": [
+      3916,
+      3
+    ],
+    "X_test": [
+      3916,
+      24,
+      8
+    ],
+    "y_test": [
+      3916,
+      3
+    ]
+  }
+}

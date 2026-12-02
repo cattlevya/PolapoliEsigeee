@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  /* Palet dasar — Mode Terang */
+  --ink: #111111;
+  --lime: #c6f432;
+  --paper: #f4f4f1;
+  --surface: #ffffff;
+  --line: #e3e3de;
+  --muted: #6b6b66;
+  --hitam: #111111;
+  --putih: #ffffff;
+
+  /* Semantik status posko */
+  --status-aman: #c6f432;
+  --status-waspada: #f2a93b;
+  --status-berisiko: #e5484d;
+  --status-penuh: #3a3a3a;
+  --status-info: #e4d4fa;
+
+  /* Skala AQI US-EPA (hanya untuk AQI) */
+  --aqi-baik: #00e400;
+  --aqi-sedang: #ffff00;
+  --aqi-sensitif: #ff7e00;
+  --aqi-tidak-sehat: #ff0000;
+  --aqi-sangat-tidak-sehat: #8f3f97;
+  --aqi-berbahaya: #7e0023;
+
+  /* Radius & elevasi */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+  --shadow-card: 0 2px 10px rgba(17, 17, 17, 0.06);
+  --shadow-float: 0 12px 32px rgba(17, 17, 17, 0.12);
+}
+
+[data-theme="dark"] {
+  --ink: #f4f4f1;
+  --paper: #161616;
+  --surface: #1f1f1e;
+  --line: #333331;
+  --muted: #a3a39c;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family:
+    var(--font-dm-sans),
+    system-ui,
+    -apple-system,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* R-39: Kursor interaksi seragam dan R-32 fokus keyboard jelas */
+a[href],
+button:not(:disabled),
+select:not(:disabled),
+summary,
+label[for],
+input[type="checkbox"]:not(:disabled),
+input[type="radio"]:not(:disabled),
+input[type="range"]:not(:disabled),
+[role="button"]:not([aria-disabled="true"]),
+[role="tab"],
+[role="switch"] {
+  cursor: pointer;
+}
+
+button:disabled,
+select:disabled,
+input:disabled,
+[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

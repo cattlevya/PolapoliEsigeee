@@ -1,0 +1,37 @@
+{
+  "versi_model": "lstm_aqi_v1",
+  "tanggal_latih": "2026-12-01T02:31:38.547681+00:00",
+  "seed": 42,
+  "dataset_sha256": "66c01d34c03f519cca6dfb61da15b5bb9823dd035e9411a4f351e73a3737c34c",
+  "titik_terinterpolasi": {
+    "aqi_us": 0,
+    "pm25": 0,
+    "pm10": 0,
+    "so2": 0,
+    "co": 0,
+    "wind_speed": 0,
+    "temp_c": 0,
+    "humidity_pct": 0
+  },
+  "hiperparameter": {
+    "lookback": 24,
+    "n_features": 8,
+    "horizon": 3,
+    "lstm_units": 64,
+    "dropout": 0.2,
+    "dense_units": 32,
+    "loss": "Huber(delta=1.0)",
+    "optimizer": "Adam(lr=0.001)",
+    "batch_size": 64,
+    "max_epochs": 50,
+    "early_stopping_patience": 10,
+    "epoch_terbaik": 16,
+    "total_epoch_dijalankan": 26
+  },
+  "jumlah_sampel": {
+    "train": 18370,
+    "val": 3916,
+    "test": 3916
+  },
+  "best_val_loss": 0.00016651627083774656
+}

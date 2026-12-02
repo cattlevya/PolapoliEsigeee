@@ -1,0 +1,37 @@
+{
+  "sumber_kualitas_udara": "Open-Meteo Air Quality API (CAMS/ECMWF)",
+  "sumber_cuaca": "Open-Meteo Historical Weather API (ERA5/ECMWF)",
+  "koordinat": {
+    "latitude": -6.1021,
+    "longitude": 105.423
+  },
+  "zona_waktu": "Asia/Jakarta",
+  "rentang_tanggal": {
+    "mulai": "2023-11-20T00:00",
+    "selesai": "2026-11-18T23:00"
+  },
+  "jumlah_baris": 26280,
+  "satuan": {
+    "aqi_us": "US-EPA AQI (0-500)",
+    "pm25": "ug/m3",
+    "pm10": "ug/m3",
+    "so2": "ug/m3",
+    "co": "ug/m3",
+    "wind_speed": "knot",
+    "temp_c": "degC",
+    "humidity_pct": "%"
+  },
+  "jumlah_null_mentah": {
+    "waktu": 0,
+    "aqi_us": 0,
+    "pm25": 0,
+    "pm10": 0,
+    "so2": 0,
+    "co": 0,
+    "wind_speed": 0,
+    "temp_c": 0,
+    "humidity_pct": 0
+  },
+  "sha256": "66c01d34c03f519cca6dfb61da15b5bb9823dd035e9411a4f351e73a3737c34c",
+  "diunduh_pada": "2026-12-01T02:28:45.642822+00:00"
+}

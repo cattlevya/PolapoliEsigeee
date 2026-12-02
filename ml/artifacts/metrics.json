@@ -1,0 +1,94 @@
+{
+  "jumlah_sampel_test": 3916,
+  "rentang_aqi_test": {
+    "min": 45.0,
+    "max": 196.0,
+    "mean": 83.83
+  },
+  "per_horizon": {
+    "H+1": {
+      "rmse": 3.3018,
+      "mae": 2.2663,
+      "r2": 0.9787,
+      "mape": 2.5833
+    },
+    "H+2": {
+      "rmse": 5.3736,
+      "mae": 2.923,
+      "r2": 0.9437,
+      "mape": 3.1369
+    },
+    "H+3": {
+      "rmse": 7.5554,
+      "mae": 4.1341,
+      "r2": 0.8888,
+      "mape": 4.4073
+    }
+  },
+  "rata_rata": {
+    "rmse": 5.4103,
+    "mae": 3.1078,
+    "r2": 0.9371,
+    "mape": 3.3758
+  },
+  "baseline_persistensi": {
+    "per_horizon": {
+      "H+1": {
+        "rmse": 5.2456,
+        "mae": 2.3138,
+        "r2": 0.9463,
+        "mape": 2.2483
+      },
+      "H+2": {
+        "rmse": 9.8407,
+        "mae": 4.5123,
+        "r2": 0.8112,
+        "mape": 4.3991
+      },
+      "H+3": {
+        "rmse": 13.7318,
+        "mae": 6.5386,
+        "r2": 0.6327,
+        "mape": 6.4126
+      }
+    },
+    "rata_rata": {
+      "rmse": 9.606,
+      "mae": 4.4549,
+      "r2": 0.7967,
+      "mape": 4.3533
+    }
+  },
+  "perilaku_lonjakan": {
+    "aqi_tinggi_ge_100": {
+      "jumlah_sampel": 595,
+      "metrik_h1": {
+        "rmse": 5.8856,
+        "mae": 4.5563,
+        "r2": 0.9227,
+        "mape": 3.766
+      }
+    },
+    "lonjakan_top_5_persen": {
+      "ambang_delta_aqi": 14.0,
+      "jumlah_sampel": 214,
+      "metrik_h1_model": {
+        "rmse": 8.5049,
+        "mae": 7.1837,
+        "r2": 0.8491,
+        "mape": 6.5644
+      },
+      "metrik_h1_baseline": {
+        "rmse": 18.9867,
+        "mae": 18.5607,
+        "r2": 0.2479,
+        "mape": 16.2488
+      }
+    }
+  },
+  "latensi_inferensi": {
+    "jumlah_uji": 200,
+    "rata_rata_ms": 60.85,
+    "p95_ms": 98.527
+  }
+}

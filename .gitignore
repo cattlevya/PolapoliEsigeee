@@ -1,0 +1,51 @@
+# Lingkungan & rahasia
+.env
+.env.local
+.env.*.local
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Database lokal
+*.db
+*.sqlite
+*.sqlite3
+
+# File uji (dikecualikan dari repositori publik)
+tests/
+**/tests/
+test_*.py
+*_test.py
+conftest.py
+*.test.ts
+*.test.tsx
+*.spec.ts
+*.spec.tsx
+
+# Rute dev preview & aset pemasaran/presentasi non-kode
+apps/web/src/app/dev/
+docs/banner-*.png
+docs/presentasi-*.pdf
+docs/logo-raksaka.png
+
+# File processed biner besar (artefak model tetap dilacak jika kecil, npz besar diabaikan)
+data/processed/*.npz
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
